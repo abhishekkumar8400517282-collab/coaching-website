@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coaching Institute</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Coaching Institute</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#teachers">Teachers</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#enrollment">Enroll Now</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome to our coaching institute. We offer a range of courses to help you succeed.</p>
+        </section>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Our coaching institute has been helping students achieve their goals since 2000.</p>
+        </section>
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <ul>
+                <li>Mathematics</li>
+                <li>Science</li>
+                <li>English</li>
+                <li>Computer Science</li>
+            </ul>
+        </section>
+        <section id="teachers">
+            <h2>Meet Our Teachers</h2>
+            <p>Our experienced teachers are here to guide you through your learning journey.</p>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@coachinginstitute.com</p>
+        </section>
+        <section id="enrollment">
+            <h2>Enroll Now</h2>
+            <form id="enrollment-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Coaching Institute. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background: #007bff;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+section {
+    padding: 20px;
+    margin: 5px;
+    background: white;
+    border-radius: 5px;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+}
+
+// script.js 
+document.getElementById('enrollment-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    alert('Thank you for enrolling!');
+});
